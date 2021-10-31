@@ -1,0 +1,1 @@
+1. Refactor web-viewer to auto connect to all online Pi clients and improve the web-viewer UI to auto re-connect on error (no interactive)
